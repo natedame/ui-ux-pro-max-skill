@@ -15,6 +15,10 @@ which of our surfaces (CNM, the proposals tool, web and app Flight Deck, decks) 
 and the sources that are NOT free. Never pay for or sign up to a source on that list's *Not
 free* section; that is Nate's call.
 
+## Then Check the Result with Impeccable (GEN-23223)
+
+After building with this skill, check the result with the `impeccable` skill (its detector, then its critique) before Nate sees it, following root `~/CLAUDE.md` -> *Outside skills we adopted* -> impeccable. Never its `live`, `shot`, `generate`, `generate-image` or a URL `detect`: they drive the installed Chrome or an image API.
+
 ## When to Apply
 
 Reference these guidelines when:
