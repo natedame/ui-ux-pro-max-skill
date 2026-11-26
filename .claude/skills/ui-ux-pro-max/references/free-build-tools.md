@@ -36,6 +36,9 @@ Run from the project root (the folder holding `components.json`).
 | [ReUI](https://reui.io) | `npx shadcn@latest search @reui -q <term>` | `npx shadcn@latest add @reui/<name>` | ~1,800 items incl. data grids and dashboard blocks. MIT |
 | [Animate UI](https://animate-ui.com) | browse the site, then `npx shadcn@latest view @animate-ui/<name>` | `npx shadcn@latest add @animate-ui/<name>` | Motion-animated primitives |
 | [beUI](https://beui.dev) | browse the site, or the list at `https://beui.dev/r/registry.json` | `npx shadcn@latest add @beui/<name>` | 160 Motion-animated components (bookshelf, before/after slider, timeline). MIT, pulled free 2026-11-25 (GEN-23006) |
+| [affectUI](https://www.affectui.com) | list at `https://www.affectui.com/r/registry.json` | `npx shadcn@latest add @affectui/<name>` | 128 free zero-dependency components for AI product UI (chat, prompt input). Pro tier is paid; a Pro item returns 401. Pulled free 2026-11-26 (GEN-23006) |
+| [BoardUI](https://www.boardui.com) | list at `https://www.boardui.com/r/registry.json` | `npx shadcn@latest add https://www.boardui.com/r/<name>.json` (no `@boardui` namespace yet) | 90 free dashboard components and blocks (modal, tables, charts). Pro tier is paid. Pulled free 2026-11-26 (GEN-23006) |
+| [Bencho](https://bencho.dev) | list at `https://bencho.dev/r/registry.json` | `npx shadcn@latest add https://bencho.dev/r/<name>.json` (no `@bencho` namespace yet) | 43 interactive micro-interaction blocks plus 30 UI sounds. MIT ([repo](https://github.com/cabralorenzo/bencho)); Pro blocks are paid. Pulled free 2026-11-26 (GEN-23006) |
 
 - **Browse for looks on [21st.dev](https://21st.dev)**, then install from a free library above.
   Its own pulls are not free (see bottom), but many of its components are the Magic UI or
@@ -85,5 +88,8 @@ Run from the project root (the folder holding `components.json`).
   authorized" to `view`/`add` without a paid login; only a few samples (e.g. `hero1`,
   `feature1`) pull free. Try one if it fits; never pay for the rest.
 - **Tailwind Plus** (formerly Tailwind UI) - paid.
+- **Originkit** (originkit.dev) - browsing is free, but fetching any component's source needs an
+  account API key. Checked 2026-11-26 (GEN-23006).
+- **HorizonX** (horizonx.so) - shader backgrounds and mockups, $24 subscription. Checked 2026-11-26 (GEN-23006).
 
 Spending on any of these is Nate's call, never a host's.
