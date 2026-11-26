@@ -35,6 +35,7 @@ Run from the project root (the folder holding `components.json`).
 | [Kibo UI](https://www.kibo-ui.com) | browse the site, then `npx shadcn@latest view @kibo-ui/<name>` | `npx shadcn@latest add @kibo-ui/<name>` | Composites: kanban, gantt, calendar, code block. MIT |
 | [ReUI](https://reui.io) | `npx shadcn@latest search @reui -q <term>` | `npx shadcn@latest add @reui/<name>` | ~1,800 items incl. data grids and dashboard blocks. MIT |
 | [Animate UI](https://animate-ui.com) | browse the site, then `npx shadcn@latest view @animate-ui/<name>` | `npx shadcn@latest add @animate-ui/<name>` | Motion-animated primitives |
+| [beUI](https://beui.dev) | browse the site, or the list at `https://beui.dev/r/registry.json` | `npx shadcn@latest add @beui/<name>` | 160 Motion-animated components (bookshelf, before/after slider, timeline). MIT, pulled free 2026-11-25 (GEN-23006) |
 
 - **Browse for looks on [21st.dev](https://21st.dev)**, then install from a free library above.
   Its own pulls are not free (see bottom), but many of its components are the Magic UI or
@@ -50,6 +51,7 @@ Run from the project root (the folder holding `components.json`).
 | [Open Props](https://open-props.style) | `<link rel="stylesheet" href="https://unpkg.com/open-props">` (design tokens as CSS variables) | MIT |
 | [Pico CSS](https://picocss.com) | `https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css` (classless base styles) | MIT |
 | [Animate.css](https://animate.style) | `https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css` | Hippocratic 2.1 (ethical-use clause) |
+| [transitions.dev](https://transitions.dev) | Copy `transitions/<name>/index.html` from https://github.com/Jakubantalik/transitions.dev (47 recipes: accordion, card stack, checkbox, confetti) | Free to use and modify; no resale of the library itself |
 | Any section-1 component | `npx shadcn@latest view @magicui/<name>` and port its CSS and keyframes | per library |
 
 ## 3. Jetpack Compose (native Flight Deck app)
